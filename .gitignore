@@ -1,0 +1,26 @@
+# Dependencies
+web/node_modules/
+
+# Build output
+**/target/
+web/dist/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+Harness.code-workspace
+
+# Qoder local cache
+.qoder/repowiki/
+
+# Environment
+.env
+*.env.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
